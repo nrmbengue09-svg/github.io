@@ -1,0 +1,31 @@
+li a{
+    text-decoration: none;
+}
+nav ul li{
+    display: inline;
+    border: 1px solid black ;
+    margin-right:20px ;
+}
+#presentation{
+    text-align: justify;
+    width: 70%;
+    margin-right: 2%;
+    font-size: 18px;
+
+}
+#block1{
+    display: flex;
+    border: 1px solid black;
+}
+#profile{
+    margin-top: 2%;
+    margin-bottom: 2%;
+
+}
+.titredepage{
+    border: 1px solid black;
+    margin-bottom: 0%;
+}
+body{
+    background-color: rgb(241, 201, 236);
+}
